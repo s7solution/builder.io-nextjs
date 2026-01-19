@@ -268,6 +268,18 @@
   border-radius: 12px;
   overflow: hidden;
   background: #FFF;
+  padding: 24px 0 0 0;
+}
+
+.tabTitle {
+  padding: 0 16px 16px 16px;
+  color: #545F71;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: -0.48px;
+  border-bottom: 1px solid #EEF1F4;
 }
 
 .table {
@@ -322,6 +334,16 @@
   font-weight: 400;
   line-height: 22px;
   letter-spacing: -0.32px;
+}
+
+.statusActive {
+  color: #10B981;
+  font-weight: 600;
+}
+
+.statusInactive {
+  color: #EF4444;
+  font-weight: 600;
 }
 
 /* Responsive adjustments */
