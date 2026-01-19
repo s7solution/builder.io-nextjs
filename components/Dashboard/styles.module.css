@@ -336,6 +336,16 @@
   letter-spacing: -0.32px;
 }
 
+.statusActive {
+  color: #10B981;
+  font-weight: 600;
+}
+
+.statusInactive {
+  color: #EF4444;
+  font-weight: 600;
+}
+
 /* Responsive adjustments */
 @media (max-width: 1280px) {
   .mainContent {
