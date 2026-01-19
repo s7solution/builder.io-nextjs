@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import React, { useState } from "react";
 import styles from "./styles.module.css";
 
 interface TableRow {
@@ -9,15 +9,36 @@ interface TableRow {
   jobTitle: string;
 }
 
+interface User {
+  id: number;
+  name: string;
+  email: string;
+  phone: string;
+  department: string;
+  status: string;
+}
+
+type TabType = "dashboard" | "events" | "users";
+
 interface DashboardProps {
   balance?: string;
 }
 
 function Dashboard({ balance = "$ 1,893.44" }: DashboardProps) {
+  const [activeTab, setActiveTab] = useState<TabType>("dashboard");
+
   const tableData: TableRow[] = [
     { id: 1, name: "Darlene Robertson", dateOfBirth: "02/07/1971", jobTitle: "Dog Trainer" },
     { id: 2, name: "Ronald Richards", dateOfBirth: "28/03/1968", jobTitle: "Marketing Head" },
     { id: 3, name: "Jenone Bell", dateOfBirth: "12/08/1985", jobTitle: "President of Sales" },
+  ];
+
+  const usersData: User[] = [
+    { id: 1, name: "Alice Johnson", email: "alice@example.com", phone: "+1 (555) 123-4567", department: "Engineering", status: "Active" },
+    { id: 2, name: "Bob Smith", email: "bob@example.com", phone: "+1 (555) 234-5678", department: "Marketing", status: "Active" },
+    { id: 3, name: "Carol Williams", email: "carol@example.com", phone: "+1 (555) 345-6789", department: "Sales", status: "Inactive" },
+    { id: 4, name: "David Brown", email: "david@example.com", phone: "+1 (555) 456-7890", department: "Engineering", status: "Active" },
+    { id: 5, name: "Emma Davis", email: "emma@example.com", phone: "+1 (555) 567-8901", department: "HR", status: "Active" },
   ];
 
   return (
